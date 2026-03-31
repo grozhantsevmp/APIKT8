@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Kanban Board</h1>
+        <form id="task-form" class="task-form">
+          <input
+            id="task-input"
+            type="text"
+            placeholder="Новая задача..."
+            maxlength="120"
+            required
+          />
+          <button type="submit">Добавить</button>
+        </form>
+      </header>
+
+      <main class="board" id="board">
+        <section class="column" data-column="todo">
+          <h2>To Do</h2>
+          <div class="cards" data-dropzone="todo"></div>
+        </section>
+
+        <section class="column" data-column="inprogress">
+          <h2>In Progress</h2>
+          <div class="cards" data-dropzone="inprogress"></div>
+        </section>
+
+        <section class="column" data-column="done">
+          <h2>Done</h2>
+          <div class="cards" data-dropzone="done"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
